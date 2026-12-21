@@ -47,7 +47,7 @@
 
     <ItemGroup>
         <PackageReference Include="Azure.ResourceManager.CosmosDB" Version="1.6.0" />
-        <PackageReference Include="Soenneker.Azure.Utils.ArmClientUtil" Version="11.0.485" />
+        <PackageReference Include="Soenneker.Azure.Utils.ArmClientUtil" Version="11.0.486" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
